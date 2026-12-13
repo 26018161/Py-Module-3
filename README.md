@@ -1,4 +1,4 @@
-## ISRAVEL Y (25018187)
+## YUVARAJ K (26018161)
 
 # 1. List Operations in Python: Sum of List Items
 
